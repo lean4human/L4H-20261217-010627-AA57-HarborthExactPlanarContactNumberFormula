@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010627-AA57-HarborthExactPlanarContactNumberFormula",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "e158431c5d9820e2aa5878db55608ad3ed2b0a7fe59e0fd390705209dc807f94",
+      "source": {
+        "revision": "d6c4dbc02db174491d8f34b293162746657936ee",
+        "path": "README.md",
+        "sha256": "0cc7fd0fe702ebd9a48908beca73b2019c94564e68d97858e4e074815a08c18a",
+        "authors": [
+          "Heiko Harborth"
+        ],
+        "locator": "Problem 664A, published solution, pp. 14–15. The exact formula and its range are stated in Bezdek and Khan, arXiv version 2, Theorem 3.1.",
+        "prior_credit": "Erdős raised the planar repeated-shortest-distance problem. Reutter conjectured the planar formula in 1972, and Harborth proved it in 1974. Bezdek and Khan record the floor and the range of validity in Theorem 3.1."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every integer $n\\ge 2$, the planar contact number is\n\n$$\nf_2(n)=\\left\\lfloor 3n-\\sqrt{12n-3}\\right\\rfloor.\n$$",
+          "title": "Harborth’s exact formula for planar contact numbers",
+          "value": "This fixes the exact planar maximum for every size of at least two, including the existence of a configuration attaining it."
+        },
+        "zh": {
+          "statement": "对每个整数 $n\\ge 2$，平面接触数满足\n\n$$\nf_2(n)=\\left\\lfloor 3n-\\sqrt{12n-3}\\right\\rfloor.\n$$",
+          "title": "Harborth 的平面接触数精确公式",
+          "value": "这条命题确定了每个至少为二的点数所对应的平面最大接触数，并要求存在达到该值的构型。"
+        }
+      }
+    }
+  }
 }
